@@ -60,7 +60,7 @@ hyperframes-editor/
 │   ├── launch.json
 │   └── skills/                  ← /hyperframes, /gsap, /make-a-video, etc.
 ├── package.json
-└── video-projects/              ← the 13 projects
+└── video-projects/              ← the 12 projects
     └── <project>/
         ├── index.html           ← root composition entry
         ├── compositions/        ← sub-comps loaded via data-composition-src
@@ -127,7 +127,7 @@ Start by opening each `final.mp4` to see the target, then open `index.html` to s
 | Project | AIS coupling | Treat as |
 |---|---|---|
 | `aisoc-hype`, `aisoc-app-release`, `aisoc-lesson-5-1`, `golden-ratio-demo` | **Heavy** — hex values hardcoded in compositions, `@aiautomationsociety` handle, AIS logo glow recipe, Nate's on-camera identity in some scenes | Reference only. Rebuild from scratch for your brand. |
-| `clickup-demo`, `first-agent-promo`, `hyperframes-sizzle`, `linear-promo-30s`, `may-shorts-*`, `context-session`, `claude-edit-intro` | **Minimal** | Good starting templates — swap the brand tokens and you're mostly there. |
+| `clickup-demo`, `first-agent-promo`, `hyperframes-sizzle`, `linear-promo-30s`, `may-shorts-*`, `claude-edit-intro` | **Minimal** | Good starting templates — swap the brand tokens and you're mostly there. |
 
 ### Find-and-fix sweep
 
