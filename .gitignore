@@ -32,3 +32,7 @@ raw-media/
 **/renders/frames/
 **/renders/frames-*/
 
+# Studio preview scratch (regenerated on every `hyperframes preview`)
+**/.thumbnails/
+**/.waveform-cache/
+
