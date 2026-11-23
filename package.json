@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "preflight": "node scripts/preflight.mjs",
-    "preflight:all": "for d in video-projects/*/; do node scripts/preflight.mjs \"$d\" || true; done"
+    "preflight:all": "for d in video-projects/*/; do node scripts/preflight.mjs \"$d\" || true; done",
+    "openrouter": "node --env-file-if-exists=.env scripts/openrouter-hello.mjs"
   },
   "keywords": [],
   "author": "",
@@ -14,5 +15,8 @@
   "type": "commonjs",
   "devDependencies": {
     "playwright": "^1.59.1"
+  },
+  "dependencies": {
+    "@openrouter/sdk": "^1.5.129"
   }
 }
