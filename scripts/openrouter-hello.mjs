@@ -46,6 +46,8 @@ try {
     chatRequest: {
       model,
       messages: [{ role: "user", content: prompt }],
+      // Without a cap, OpenRouter reserves credits for the model's max output (65k+).
+      maxTokens: Number(process.env.OPENROUTER_MAX_TOKENS ?? 512),
       stream: false,
     },
   });
@@ -65,7 +67,7 @@ try {
   if (err instanceof UnauthorizedResponseError) {
     console.error("401: API key rejected. Check OPENROUTER_API_KEY.");
   } else if (err instanceof PaymentRequiredResponseError) {
-    console.error("402: out of credits. Top up at https://openrouter.ai/settings/credits");
+    console.error(`402: insufficient credits for this request. ${err.body}\nTop up at https://openrouter.ai/settings/credits or try a cheaper/free model via OPENROUTER_MODEL.`);
   } else if (err instanceof TooManyRequestsResponseError) {
     console.error("429: rate limited. Wait and retry.");
   } else if (err instanceof OpenRouterError) {
